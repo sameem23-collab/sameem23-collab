@@ -1,16 +1,66 @@
-## Hi there 👋
 
-<!--
-**sameem23-collab/sameem23-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Sameem S 👋
 
-Here are some ideas to get you started:
+### Python & Django Developer | Full Stack Developer | Agentic AI Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+MCA graduate passionate about building scalable web applications, intelligent automation systems, and REST APIs.
+
+📍 Chennai, India | Open to Work
+
+## 💻 Technical Skills
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+## 🚀 Featured Projects
+
+### AI Job Hunter
+
+AI-powered career automation platform featuring:
+
+- Intelligent job matching
+- ATS resume tailoring
+- Automated application scheduling
+- AI career assistant
+- Application tracking
+
+[Live Demo](https://ai-job-hunter-five-psi.vercel.app) | [Project Showcase](https://github.com/sameem23-collab/AI-Job-Hunter-Showcase)
+
+### IndieBank
+
+Full-stack Django banking simulation featuring account management, fund transfers, transaction history and admin management.
+
+[Live Website](https://indiebank-rdrd.onrender.com)
+
+## 🎓 Education
+
+- Master of Computer Applications (MCA)
+- Academic Score: 85%
+
+## 📜 Certifications
+
+- AWS Cloud Practitioner Essentials
+- Cisco Introduction to Modern AI
+- Cisco Data Analytics Essentials
+
+## 🎯 Open to Opportunities
+
+- Python Developer
+- Django Developer
+- Backend Developer
+- Full Stack Developer
+- Junior Software Developer
+
+Preferred location: Chennai or Remote.
+
+## 🤝 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sameem-s-124478289)
+
+---
+⭐ Passionate about learning, building and solving real-world problems.
