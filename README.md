@@ -29,13 +29,15 @@ AI-powered career automation platform featuring:
 - AI career assistant
 - Application tracking
 
-[Live Demo](https://ai-job-hunter-five-psi.vercel.app) | [Project Showcase](https://github.com/sameem23-collab/AI-Job-Hunter-Showcase)
+[Live Demo](https://ai-job-hunter-five-psi.vercel.app) | [Project Showcase](https://github.com/sameem23-collab/AI-Job-Hunter-Showcase) | [🎬 Demo Video](https://github.com/sameem23-collab/AI-Job-Hunter-Showcase/releases/latest)
 
-### IndieBank
+### 🏦 IndieBank
 
-Full-stack Django banking simulation featuring account management, fund transfers, transaction history and admin management.
+Full-stack Django banking simulation featuring customer dashboards, account management, fund transfers, scheduled payments, transaction history, loans, credit cards, AI banking assistant and admin management.
 
-[Live Website](https://indiebank-rdrd.onrender.com)
+**Tech Stack:** Python, Django, REST APIs, PostgreSQL, HTML, CSS, JavaScript
+
+[🌐 Live Website](https://indiebank-rdrd.onrender.com/) | [📂 Project Showcase](https://github.com/sameem23-collab/IndieBank-Showcase) | [🎬 Demo Video](https://github.com/sameem23-collab/IndieBank-Showcase/releases/tag/v1.0.0)
 
 ## 🎓 Education
 
