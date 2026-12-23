@@ -29,7 +29,7 @@ AI-powered career automation platform featuring:
 - AI career assistant
 - Application tracking
 
-[Live Demo](https://ai-job-hunter-five-psi.vercel.app) | [Project Showcase](https://github.com/sameem23-collab/AI-Job-Hunter-Showcase) | [🎬 Demo Video](https://github.com/sameem23-collab/AI-Job-Hunter-Showcase/releases/latest)
+[🌐 Live Demo](https://ai-job-hunter-five-psi.vercel.app) | [📂 Project Showcase](https://github.com/sameem23-collab/AI-Job-Hunter-Showcase) | [🎬 Demo Video](https://github.com/sameem23-collab/AI-Job-Hunter-Showcase/releases/latest)
 
 ### 🏦 IndieBank — Digital Banking Management System
 
