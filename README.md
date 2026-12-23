@@ -19,7 +19,7 @@ MCA graduate passionate about building scalable web applications, intelligent au
 
 ## 🚀 Featured Projects
 
-### AI Job Hunter
+### 🤖 AI Job Hunter — Agentic AI Career Automation Platform
 
 AI-powered career automation platform featuring:
 
@@ -31,7 +31,7 @@ AI-powered career automation platform featuring:
 
 [Live Demo](https://ai-job-hunter-five-psi.vercel.app) | [Project Showcase](https://github.com/sameem23-collab/AI-Job-Hunter-Showcase) | [🎬 Demo Video](https://github.com/sameem23-collab/AI-Job-Hunter-Showcase/releases/latest)
 
-### 🏦 IndieBank
+### 🏦 IndieBank — Digital Banking Management System
 
 Full-stack Django banking simulation featuring customer dashboards, account management, fund transfers, scheduled payments, transaction history, loans, credit cards, AI banking assistant and admin management.
 
