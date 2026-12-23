@@ -7,6 +7,12 @@ MCA graduate passionate about building scalable web applications, intelligent au
 
 📍 Chennai, India | Open to Work
 
+## 🌐 Professional Portfolio
+
+[![Portfolio](https://img.shields.io/badge/View_My_Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=00C7B7)](https://sameem-s-portfolio.netlify.app/)
+
+Explore my projects, technical skills, professional experience, certifications and live project demos.
+
 ## 💻 Technical Skills
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
