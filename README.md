@@ -5,7 +5,7 @@
 
 MCA graduate passionate about building scalable web applications, intelligent automation systems, and REST APIs.
 
-📍 Chennai, India | Open to Work
+📍 Chennai, India | Open to Work | Open to Remote Opportunities
 
 ## 🌐 Professional Portfolio
 
