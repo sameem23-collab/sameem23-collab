@@ -9,10 +9,6 @@ MCA graduate passionate about building scalable web applications, intelligent au
 
 ## 🌐 Professional Portfolio
 
-📍 Chennai, India | Open to Work
-
-## 🌐 Professional Portfolio
-
 [**Visit My Portfolio**](https://sameemshaji-portfolio.netlify.app/)
 
 Explore my featured projects, technical expertise, internship experience, certifications, résumé and live project demonstrations.
