@@ -5,7 +5,7 @@
 
 MCA graduate passionate about building scalable web applications, intelligent automation systems, and REST APIs.
 
-📍 Chennai, India | Open to Work | Open to Remote Opportunities
+📍 Chennai, India | Open to Work (Chennai & Remote)
 
 ## 🌐 Professional Portfolio
 
@@ -22,7 +22,14 @@ Explore my featured projects, technical expertise, internship experience, certif
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
+![Django REST Framework](https://img.shields.io/badge/Django_REST_Framework-A30000?style=for-the-badge&logo=django&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-8B5CF6?style=for-the-badge)
 ## 🚀 Featured Projects
 
 ### 🤖 AI Job Hunter — Agentic AI Career Automation Platform
@@ -68,7 +75,8 @@ Preferred location: Chennai or Remote.
 
 ## 🤝 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sameem-s-124478289)
-
+[LinkedIn](https://www.linkedin.com/in/sameemshaji/)
 ---
-⭐ Passionate about learning, building and solving real-world problems.
+
+
+⭐ Passionate about learning, building innovative solutions, and solving real-world problems through technology.
