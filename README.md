@@ -10,6 +10,7 @@ MCA graduate passionate about building scalable web applications, intelligent au
 ## 🌐 Professional Portfolio
 
 [**Visit My Portfolio**](https://sameem-s.netlify.app)
+
 Explore my featured projects, technical expertise, internship experience, certifications, résumé and live project demonstrations.
 
 ## 💻 Technical Skills
